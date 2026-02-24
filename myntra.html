@@ -1,0 +1,696 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+
+<!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+
+<!-- Signin -->
+ 
+<div class="flex min-h-full flex-col justify-center px-10 py-40 lg:px-8 bg-gray-400">
+  <div class="sm:mx-auto sm:w-full sm:max-w-sm">
+    <img src="https://www.freepnglogos.com/uploads/logo-myntra-png/myntra-brand-logo-png-1.png" alt="Your Company" class="mx-auto h-20 w-80" />
+    <h2 class="mt-10 text-center text-2xl/9 font-bold tracking-tight text-black w-100">Sign in to your account</h2>
+  </div>
+
+  <div class="mt-10 sm:mx-auto sm:w-full sm:max-w-sm ">
+    <form action="#" method="POST" class="space-y-6 ">
+      <div>
+        <label for="email" class="block text-sm/6 font-medium text-black-80">Email address</label>
+        <div class="mt-2 border-1">
+          <input id="email" type="email" name="email" required autocomplete="email" class="block w-full rounded-lg bg-white/5 px-3 py-1.5 text-base text-white outline-1 -outline-offset-1 outline-white/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6" />
+        </div>
+      </div>
+
+      <div>
+        <div class="flex items-center justify-between">
+          <label for="password" class="block text-sm/6 font-medium text-black-80">Password</label>
+          <div class="text-sm ">
+            <a href="#" class="font-semibold text-indigo-400 hover:text-indigo-300">Forgot password?</a>
+          </div>
+        </div>
+        <div class="mt-2 border-1">
+          <input id="password" type="password" name="password" required autocomplete="current-password" class="block w-full rounded-md bg-white/5 px-3 py-1.5 text-base text-white outline-1 -outline-offset-1 outline-white/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6" />
+        </div>
+      </div>
+
+      <div>
+        <button type="submit" class="flex w-full justify-center rounded-md bg-indigo-500 px-3 py-1.5 text-sm/6 font-semibold text-white hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">Sign in</button>
+      </div>
+    </form>
+
+    <p class="mt-10 text-center text-sm/6 text-gray-400">
+      Not a member?
+      <a href="#" class="font-semibold text-indigo-400 hover:text-indigo-300">Start a 14 day free trial</a>
+    </p>
+  </div>
+</div>
+
+<!-- navbar -->
+<nav class="relative bg-pink-700">
+  <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+    <div class="relative flex h-16 items-center justify-between">
+      <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+        <!-- Mobile menu button-->
+        <button type="button" command="--toggle" commandfor="mobile-menu" class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
+          <span class="absolute -inset-0.5"></span>
+          <span class="sr-only">Open main menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 in-aria-expanded:hidden">
+            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
+            <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
+        <div class="flex shrink-0 items-center">
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQgAAACUCAMAAABY+0dBAAABhlBMVEX////zGLDvVQ//kCz9/f0AAAAgHx38//8dHBqgoKBwcG/zAKzr6+v19fX6+vobGhjKysrvVwAIBgGpqagjIyAQDguTk5OMi4qTAAD3F7UWFRL/lCzl5eXS0tHa2tkqKirvTgDyALnrNX21tbTTIIRIR0W/v77Ch4ubGyby5uedIy3ewMKiJTfKmp7Ppaf6dFlXV1Z8fHr/lxhlZGM4ODbuPwD3ldL61Oz77ff/ix34rdz0aBr0Prf2dce0aW3o1tavXWGYDhmoSUyvPS7LXi3ccC68TC23F2O2IVrKTkiiOT2xJU/cHZGnI0H8cGbvgyy+PQ/APCKXJR/fTRj6aXPrOm74Xnr3UYevKiPxRF72SZTxSFLxF53wTTePGQH7fj/uKpPGMwCmADanGwKbNkbLeG+/CwCfSD75nL//oT3bln/71t/9tHTYlIz2v6/9xJn6p3/tZDj91rr85tTxiFmxd2/9pmO+PW34webFaoP5eyP0nYj1XsD40cfQQYfwfGLdo7b1s5ck/u/fAAAO5klEQVR4nO1cCVsb1xWdkWbRNiMhMYB2EQlJyBiLSCx2WSxsDMVQbGgSpyFOmqRt0qZpHJKUxCGu/3nvfbNolvckIKWW/L3z5YvRaN547nnnrjNYEDg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4OK4FSXrTd3ADkAiuvOBto8I26PJ2OSveJipwY7Xbm42tS9tFpLB4lRXjADTlVqsJuH1Ju5CH+fs9WNHQ3x4m0JDGTLMFmLmvXcYuk7meuWL+bWECzNAbxCi0a1sbHicID81mq7mw0IQVbwkTyMPtXrP14OHOw0ethZnN4UzAEtTD4W6ttrfw1mgC3H2xdbzw+6N8Ph/eebDQawxjAqze2u8dPz7IZrNi7bBFuBt7JqzdPfhDPgzIHz1aaC5KA5nADLPdaz15JysCsgePj3sNaeyZwOi/31uozd4hRITz4Qet/VuDzMKvNnutpxPviARZ8fC4uTjuRODtw+7WxNk7YRsPmttbA+yCb273Fp6GbCIAreZg7sYAcPeN3nEt6ybi6EFvkx3+iCu1noaAiKxoa+J40IpxAFp13NwFi1xE5I9aM0ypk0Kq+WAi5FZE9qA1MzTEjjQkIXG/9xhtmTWDpcnETrPHcg6sOZrHoZBbEYBaszfOzgHhv9E7FLM+IsLhh71tnbrBKKH93olJhOjCbm+M6yri7s0DsrGzf3QTcfRo5jbNLLPDeBIiRLznJkLcm2mMLxHC/OZMzbRj9n03EfmjZpPmHKQIfRqiEJE9OJwZV+eQJH1xZs8yZPaDd8NuJnaam5ThhCSUes9OLCI+9CgiW+vtX2WcMTpAmfcWDqyIl/2Th4hw/hGlSILP25ZjABEfnXqZeEx3p5EHyBwcw6kFTvNhLxMk+nlXQEyZeTphE/FxPOshQmweb42hJIhVey47/ETsNBu+ngOo6z0L2Zg4OfUQAc7xfHNwlzKSAKuajmNgkAj78XDfGy8lQW30Tib6THhdA53jePziJXYMfcdAIj7xE3H0zFstQvO98DTUx8SnWR8Rp81NvzuNOjBStg7dVtjtpws7TfcGg+o3eyE3Ee/4iIAC8/nimGUOnFI+P3AbMvv+u34iwk/u9yVBasoTDxHv+XkQxcf3h0hCKxVTgIL3aAmPFYv6DVnLBpkx7XmD/qcBIvI7M04awGnM5uchDxEfBRSRrQ2rqqrK5KSiROY8BwtzETyaS9ycxQyQsbXPBjGoiPzDBTsNgHWLz068RJwEFSHu7g9uOaJyBCF7JBHNUQ5eDloxM129+jILROY1/27eDRARPvp80SQCY8rmn0NeTAR5yB70BldV07KCkJfcBztp8+DViaimZVmevvIyG9hLf+a3YfaTQLQE57AkgdR9fuInwp82kInd5sAosWTanMy5jhXnciYRpStbkpmMKMa1icAI0fILAvrPoG+E86YkJBxc+AVBSxuQQj8b2IXGDMU0OtU/Bp4ROHZJ/EYiBK3xOGjCBzQijr7AxEEE4ecBouUsxTlqM4NmVW1z85V03ze0mGyRU7+yKb+JCBREsxaM+MG0gUw8WiTP//Vtv2MgExQiRLE3SBKWFyjJrpMrbc9Q5Mz/mwidIgjAEYWI8JH5HIsiCGq0REkcD4gS3SSkSTA8MulsfwYEkUSPuWTUSyT6V68iEVPBczSt/2OClZXB33tBQQDu0CQRfkja8X0KD9RoCUw8Z0tCAyJycygBw/aNxJKsJMuxtJVK9GJ0qa1E7fOjsU57Dqyqtjsx/LrYMSBPdArmynYZokukPNdu4wJtut1pI7+ljsmpVo914Ww5Lcco4Qcn+IGUQUCLluHw3b/Afcz/dYJGxIc038ge/I0piUI5qchTUSOi5NrWRhW7OUWOYlpNt5GIaVk20h3r/FIZrCgLWH/IsiIUYnIaTZcni/gl+QAfc4bcRWLgWyBTh3MNqNjgZFk2vS4iyzHNfy/YTFMF4Z/NOCn0liBsVmiKCH1MI0IUF5hPA4qwhfJUCSSRLFu+UQUKZC0K/ze6uKheRtFYmbSOX0YJEYoymZmTlQixXUYaS+mkYiEiEyLSwK+2JCfh6kBEB/wtZ6TTBi6Rp3wFPJaIdEGIX35FIyJ89+/a1hOaIEKVO+tx2oVqmwmGJFKTSARJolZEgG1EKVRJoMBFCbj/SNL0DTDKqrOQiIhs5OSkQXKMDJIo5WSSjHOw8bJmEhHpkpItl9QwG8lytx2LtXMYmLpFvyCE/QOaIMT1f3xNKS4BO/P/pAti+ZsNKhHi4S0GESS4RYWMAn+Yjl6IJDFv1omhZNGUgRGE7F9CySkG6UuQCDihO1WtEksxw2j1agyN7lQBFhFKEn1MLi/B56XuUiZVSiRKVdSE7K3EMQEsUHkQ19V/0YkIf/uCykNo+ewenYga67kXMBBJZgSt7xsghaSSEFLEOmJ9CgNqm/gGHjUNIEQYsZJu1R2yKRlMn2k72RAiUCDtahEDUKlkxwUiLK9vABH3qRFCjG+o39GJyP+OzkNoWVilEpE9OGQ8KZtKghYyZoEpT8EZOvQZMmx/iRBB4qfeRt8g5sPmW60YEmHH16qXCMNLRE7JBPJlkRDhDpdEENRNFOPn6tlXVCZ+ZhBR+V5YowcJcZcRLpdQCVVzq9PoG5psltYFud9sTJEIgrcN0VDuaA4RlsX1QUSQy3uQSGU6BoWIH+iCEOO6qlGDRP5nliAuVH2FIYkv6N04KCHXxZyOwR8JiMqTxlwBiYg4zUYCrcO8UZSdY4QIq3IiDjPFICLnLq/0RHQOCwlSrnmJELa26XsYX1clRpBgeoamquf0q4l79AENbE1uDsM3RjzcdSwi8A4TECmceNZOmz+DaxtWInUTUfQS4ZhOska5nxz0EuQNAxJoZDJia6wviMVdhmesABHf0RIoSxCVO7qkrtKvlq3R30kjRKBpGBNy5YKGQQCDZgKrTUvv5pbDfeeSzj4SIqJUIgwGEVpGgaunu52lqE27SxBa44BBxBoQcfYjRRJMz3gtSeoaI4GKj2nVpQZx0DATgoKG18E+83OibTjWCQKURLluAQxORqyyy02EyzWikYAinKFGtQwBKTedSvSZdQli698MHsAzwC5akGB6xhksURkJNLu7SCEiAV24Ycb+KSwlO+gZ05jWtI7dbCDIDhaX0naxcfkY0Sei0CG5l+TMepCIRVaoXCFEfHcFz/hkHok4Z/jG6ReUIFFAIsw0QPJlMmInSlIcOC0G5hAjRspxYSgRzmjDS0QKHMu+YIAIYf6nUwYRq4SIs2CQYHrGSx1XrP3CkMRnlAeh2GQYHbJJWtfshyxP0VAEhj3c1ucwzoPqu3az7iaiPpAIO0ZU+2f5XQM9gxUq19eQCEkNBgmWZ1QuzBX0BArhshEkIgXWGzHT1inZParSiaVd+8Sq+aWlHjYRZoeWYhFhKaKeTPqIkNieoaOQJUpxyeLhewgRAvrGOsM5WsGHXnWonu0NLGLloEQmzbGURMYzZfvEQhn1Ekk6RQGDCOzhoabutqcDRKRIZRJNJFId0oz36wicwDJCpekZSIR26RDx0qKO6Rt7wc4LibAnMgXME7Cdif4G9mfbxFOUZNdJAaRNn7ZNdDKt3rH7zwARBaxGFDKXMcqTnoIKPGOPIQj0DMKV3zeYfUboG3sFI4FmT38IEFEtJyN2oSyZfZTt4CnZmirYux7BvtL5zCBCqOeIE03abXiyX0dUFRKFIgY0YaRuc5ouyBn0Btz2DDTrzOcbLEG8OlPNRz+svCGK24G3JTK4QfYYLoUfnMm1+cm51xLqJd2f5uKEyp5plvBn22nqbbIQK/FEB0dSjoi0TJl8MxctCfhN1L44hIifWPd87jzZU71EsD3Dyo5wVVaQ+DWQNwruB8AaeRxs61XDDynn/ATptTXqSt3zGLmQqkajmWoCS2r3BfFzdXo6Wi9J5lNmZ4Uk6LsMQWyYnkGI8NRUeRYPLy761DHyhnh6+/qvCJRQzJ3h55Fb0HXW+9KaRnnCDh040zNU53f2VO1SRLxSVWfFGoOI+E/qgGdeA2HO6IrDT7wOJKHBCpWrrtcgJE+4ZIXK133qJJXhG+Kv13p/BmQc7WIRMDf83OsAbvxXlmf0f49V8pQSrFHExIt51TFRYvXi2QPW6HIglswpfC53Y4JQGZ4h3lPdRGj9ORUreVZeukQPS0Q6E6f/uQ4RWDZDrsxFb+gdJKgiGL68rve3Fx8IusYzDMdYnvesYLWg8S+v87phqmwmvcATmf8RJIF1uysuq0gp4bwowfCMyvfuKIidF10S8Y3rBIlEdGlpulq6qReq4M4ZJWBc98R2kISTQRlELF+ovhWM0eUv13oVV9e0m1KDQIigB3evIMxwmR8YIiov/NSpq3RJuNLRyAD0yyDC/08fwGdLEgwils8CL2kzJCGeqyNIxCqVCFcxZZ/pDKroRFTuaMEVq9QHHPF71y6pbgzMgfOaf9Ncs0s6ERcB66B6p0oifm/0/qUNRpdIvVVIHGEmEZVX80G9MyRhd7WjBDoR5ogucK4tCaoigoIwWy+q340NEXTt2q0XhYjKS3+EsFbQYvHYENHvv30nW0//gkRA/02NfxK1XouvjGKMCAbL+Po5I6oDE9BxULKGp8vwrhCCUWI0s0ZQu/EV9m8+S2c0Iip3VEZlINHmEiNJRHBsAI7BLPxIOx4gonJyMeC354O91/r56P1qU3DcTOYxbCIk7eu7vl6jUvlmwA5Dfen/G35ZHb3KMjA/iYurg3QrkWfjPiJeD1nhezY+irEyMD+Ji6xA2T9//kfPW4XLL/WBS+A779MeZix+s/BIIo4T/MF3CUzoPy735bD8ejAPpiZcTMQ3RpIHTzSD+KAOlS0sUL9dtl6xXIb4MMwucsWN/t8xjLg3Bbirc1MN4oo0nAez/bp4ATGyUjnBDuNyK1bxb4jHxY2hxL0p4F1q9zY2Nu6tqZexytxi9eLlq29fzwvDPMleADI6X9nYWFkbWR4EU+wC/nfpaC7ZSy67wqRCEC5J9ZuCZOPqS25yxRvBNW7w6ktGnQQODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4OjrcU/wU8xsJG6BsJRwAAAABJRU5ErkJggg==" alt="Your Company" class="h-8 w-auto" />
+        </div>
+        <div class="hidden sm:ml-6 sm:block">
+          <div class="flex space-x-4">
+            <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+            <a href="#" aria-current="page" class="rounded-md bg-gray-900 px-3 py-2 text-sm font-medium text-white">Dashboard</a>
+            <a href="#" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Women</a>
+            <a href="#" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Men</a>
+            <a href="#" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Kidswear</a>
+          </div>
+        </div>
+      </div>
+      <div class="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+        <button type="button" class="relative rounded-full p-1 text-gray-400 focus:outline-2 focus:outline-offset-2 focus:outline-indigo-500">
+          <span class="absolute -inset-1.5"></span>
+          <span class="sr-only">View notifications</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+            <path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <!-- Profile dropdown -->
+        <el-dropdown class="relative ml-3">
+          <button class="relative flex rounded-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">
+            <span class="absolute -inset-1.5"></span>
+            <span class="sr-only">Open user menu</span>
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="" class="size-8 rounded-full bg-gray-800 outline -outline-offset-1 outline-white/10" />
+          </button>
+
+          <el-menu anchor="bottom end" popover class="w-48 origin-top-right rounded-md bg-white py-1 shadow-lg outline outline-black/5 transition transition-discrete [--anchor-gap:--spacing(2)] data-closed:scale-95 data-closed:transform data-closed:opacity-0 data-enter:duration-100 data-enter:ease-out data-leave:duration-75 data-leave:ease-in">
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Your profile</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Settings</a>
+            <a href="#" class="block px-4 py-2 text-sm text-gray-700 focus:bg-gray-100 focus:outline-hidden">Sign out</a>
+          </el-menu>
+        </el-dropdown>
+      </div>
+    </div>
+  </div>
+
+  <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
+    <div class="space-y-1 px-2 pt-2 pb-3">
+      <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+      <a href="#" aria-current="page" class="block rounded-md bg-gray-900 px-3 py-2 text-base font-medium text-white">Dashboard</a>
+      <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Women</a>
+      <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Men</a>
+      <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Kids</a>
+    </div>
+  </el-disclosure>
+</nav>
+
+<!-- Hero section -->
+ <div class="p-5 w-full">
+    <img src="https://blog.myntra.com/wp-content/uploads/2022/09/Early-access-for-the-Myntra-Big-Fashion-Festival-has-begun_-Irresistible...-1.jpg" alt="">
+ </div>
+
+<!-- logo sec -->
+ <div class="bg-white py-25 sm:py-20">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+
+    <h2 class="text-center text-lg/8 font-semibold text-gray-900">Trusted by the world’s most innovative teams</h2>
+    <div class="mx-auto mt-10 grid max-w-lg grid-cols-4 items-center gap-x-8 gap-y-10 sm:max-w-xl sm:grid-cols-6 sm:gap-x-10 lg:mx-0 lg:max-w-none lg:grid-cols-6">
+      
+        <div class="w-50 h-50 rounded-full border-2 border-solid p-10 bg-blue-200 flex items-center ">
+        <img width="158" height="48" src="https://tailwindcss.com/plus-assets/img/logos/158x48/transistor-logo-gray-900.svg" alt="Transistor" class="col-span-2 max-h-12 w-full object-contain lg:col-span-1" />
+      </div>
+      
+      <div class="w-50 h-50 rounded-full border-2 border-solid p-10 bg-blue-200 flex items-center">
+            <img width="158" height="48" src="https://tailwindcss.com/plus-assets/img/logos/158x48/tuple-logo-gray-900.svg" alt="Tuple" class="col-span-2 max-h-12 w-full object-contain lg:col-span-1" />
+      </div>
+      
+      <div class="w-50 h-50 rounded-full border-2 border-solid p-10 bg-blue-200 flex items-center" >
+              <img width="158" height="48" src="https://tailwindcss.com/plus-assets/img/logos/158x48/savvycal-logo-gray-900.svg" alt="SavvyCal" class="col-span-2 max-h-12 w-full object-contain sm:col-start-2 lg:col-span-1" />
+      </div>
+      
+      <div class="w-50 h-50 rounded-full border-2 border-solid p-10 bg-blue-200 flex items-center">
+         <img width="158" height="48" src="https://tailwindcss.com/plus-assets/img/logos/158x48/statamic-logo-gray-900.svg" alt="Statamic" class="col-span-2 col-start-2 max-h-12 w-full object-contain sm:col-start-auto lg:col-span-1" />
+    </div>
+
+    <div class="w-50 h-50 rounded-full border-2 border-solid p-10 bg-blue-200 flex items-center ">
+        <img width="158" height="48" src="https://tailwindcss.com/plus-assets/img/logos/158x48/transistor-logo-gray-900.svg" alt="Transistor" class="col-span-2 max-h-12 w-full object-contain lg:col-span-1" />
+      </div>
+
+      <div class="w-50 h-50 rounded-full border-2 border-solid p-10 bg-blue-200 flex items-center">
+            <img width="158" height="48" src="https://tailwindcss.com/plus-assets/img/logos/158x48/tuple-logo-gray-900.svg" alt="Tuple" class="col-span-2 max-h-12 w-full object-contain lg:col-span-1" />
+      </div>
+
+      </div>
+  </div>
+</div>
+<!-- Products -->
+ <div class="bg-white-300">
+  <div class="mx-auto max-w-2xl px-4 py-16 sm:px-6 sm:py-20 lg:max-w-7xl lg:px-8 shadow-2xl bg-white-900">
+    <h2 class="sr-only">Products</h2>
+
+    <div class="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-8 xl:gap-x-8 bg-white-900 ">
+      <a href="#" class="group">
+         <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-01.jpg" alt="Tall slender porcelain bottle with natural clay textured body and cork stopper." class="aspect-square w-full rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8 " />
+        <h3 class="mt-4 text-sm text-gray-700">Earthen Bottle</h3>
+        <p class="mt-1 text-lg font-medium text-gray-900 ">$48</p>
+      </a>
+      <a href="#" class="group">
+         <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-02.jpg" alt="Olive drab green insulated bottle with flared screw lid and flat top." class="aspect-square w-full rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8" />
+        <h3 class="mt-4 text-sm text-gray-700">Nomad Tumbler</h3>
+        <p class="mt-1 text-lg font-medium text-gray-900">$35</p>
+      </a>
+      <a href="#" class="group">
+         <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-03.jpg" alt="Person using a pen to cross a task off a productivity paper card." class="aspect-square w-full rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8" />
+        <h3 class="mt-4 text-sm text-gray-700">Focus Paper Refill</h3>
+        <p class="mt-1 text-lg font-medium text-gray-900">$89</p>
+      </a>
+      <a href="#" class="group">
+            <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-04.jpg" alt="Hand holding black machined steel mechanical pencil with brass tip and top." class="aspect-square w-full rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8" />
+        <h3 class="mt-4 text-sm text-gray-700">Machined Mechanical Pencil</h3>
+        <p class="mt-1 text-lg font-medium text-gray-900">$35</p>
+      </a>
+      <a href="#" class="group">
+        <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-05.jpg" alt="Paper card sitting upright in walnut card holder on desk." class="aspect-square w-full rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8" />
+        <h3 class="mt-4 text-sm text-gray-700">Focus Card Tray</h3>
+        <p class="mt-1 text-lg font-medium text-gray-900">$64</p>
+      </a>
+      <a href="#" class="group">
+        <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-06.jpg" alt="Stack of 3 small drab green cardboard paper card refill boxes with white text." class="aspect-square w-full rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8" />
+        <h3 class="mt-4 text-sm text-gray-700">Focus Multi-Pack</h3>
+        <p class="mt-1 text-lg font-medium text-gray-900">$39</p>
+      </a>
+      <a href="#" class="group">
+        <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-07.jpg" alt="Brass scissors with geometric design, black steel finger holes, and included upright brass stand." class="aspect-square w-full rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8" />
+        <h3 class="mt-4 text-sm text-gray-700">Brass Scissors</h3>
+        <p class="mt-1 text-lg font-medium text-gray-900">$50</p>
+      </a>
+      <a href="#" class="group">
+        <img src="https://tailwindcss.com/plus-assets/img/ecommerce-images/category-page-04-image-card-08.jpg" alt="Textured gray felt pouch for paper cards with snap button flap and elastic pen holder loop." class="aspect-square w-full rounded-lg bg-gray-200 object-cover group-hover:opacity-75 xl:aspect-7/8" />
+        <h3 class="mt-4 text-sm text-gray-700">Focus Carry Pouch</h3>
+        <p class="mt-1 text-lg font-medium text-gray-900">$32</p>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- product overview -->
+ <div class="mt-2">
+  <div class="mx-auto max-w-2xl px-4 py-16 sm:px-6 sm:py-24 lg:max-w-7xl lg:px-8 ">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900">Customers also purchased</h2>
+
+    <div class="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8 ">
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://images.pexels.com/photos/325876/pexels-photo-325876.jpeg" alt="Front of men&#039;s Basic Tee in black." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80 " />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-white-700 font-bold ">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0 "></span>
+                Basic Tee
+              </a>
+            </h3>
+            <p class="mt-1 text-sm font-bold ">Black</p>
+          </div>
+          <p class="text-sm font-medium font-bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900">
+        <img src="https://images.pexels.com/photos/1682699/pexels-photo-1682699.jpeg" alt="Front of men&#039;s Basic Tee in white." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between pl-3">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0 "></span>
+                Basic Tee
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold">Aspen White</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 font-bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900">
+        <img src="https://images.pexels.com/photos/3965545/pexels-photo-3965545.jpeg" alt="Front of men&#039;s Basic Tee in dark gray." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Basic Tee
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold">Charcoal</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 font-bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900">
+        <img src="https://images.pexels.com/photos/5709661/pexels-photo-5709661.jpeg" alt="Front of men&#039;s Artwork Tee in peach with white and brown dots forming an isometric cube." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-80" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Artwork Tee
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold">Iso Dots</p>
+          </div>
+          <p class="text-sm font-medium black-black-900 font-bold pr-3">$35</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- product overview1 -->
+  <div class="mt-2">
+  <div class="mx-auto max-w-2xl px-4 py-16 sm:px-6 sm:py-24 lg:max-w-7xl lg:px-8 ">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 pl-5">Women Kurtis</h2>
+
+    <div class="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8 ">
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://cdn.pixabay.com/photo/2022/09/22/09/54/woman-7472039_1280.jpg" alt="Front of men&#039;s Basic Tee in black." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90 " />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-white-700 font-bold pl-3 ">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                kurti and Pant
+              </a>
+            </h3>
+            <p class="mt-1 text-sm font-bold pl-3"> White</p>
+          </div>
+          <p class="text-sm font-medium font-bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900">
+        <img src="https://img.theloom.in/blog/wp-content/uploads/2023/09/14-03-23-918-e1695289116121.png" alt="Front of men&#039;s Basic Tee in white." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+               kurti Only
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Yellow</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 font-bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://t4.ftcdn.net/jpg/12/99/84/11/240_F_1299841189_pzPRIGPvQ2rBNnji1jRGwdSaoD0O7EeU.jpg" alt="Front of men&#039;s Basic Tee in dark gray." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+               Embedded Kurti
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Darkblue</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 font-bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://t4.ftcdn.net/jpg/15/92/98/13/240_F_1592981313_7JoTDUVMOy89abP86QbuAjTDHyAMvnSb.jpg" alt="Front of men&#039;s Artwork Tee in peach with white and brown dots forming an isometric cube." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Kurtaset
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Iso Dots</p>
+          </div>
+          <p class="text-sm font-medium black-black-900 font-bold pr-3">$35</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- product overview2 -->
+  <div class="mt-2">
+  <div class="mx-auto max-w-2xl px-4 py-16 sm:px-6 sm:py-24 lg:max-w-7xl lg:px-8 ">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 pl-5">Men Footwear</h2>
+
+    <div class="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8 ">
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://t4.ftcdn.net/jpg/06/58/07/85/240_F_658078586_j0mXD6y8edHgVMJs5cL1JfLlzTSJ6y6y.jpg" alt="Front of men&#039;s Basic Tee in black." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90 " />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-white-700 font-bold pl-3 ">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Shoes
+              </a>
+            </h3>
+            <p class="mt-1 text-sm font-bold pl-3"> Multicolors</p>
+          </div>
+          <p class="text-sm font-medium bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900">
+        <img src="https://t3.ftcdn.net/jpg/06/73/93/68/240_F_673936880_5ropD4vDx5MuY1votHfQP0iXfulvYvrf.jpg" alt="Front of men&#039;s Basic Tee in white." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+               Men Shoes
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Light Brown</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://t4.ftcdn.net/jpg/04/75/30/69/240_F_475306991_9paqrbMJbQpU5X1odxHX173HZBScfrVP.jpg" alt="Front of men&#039;s Basic Tee in dark gray." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+               Shoes
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Multicolors</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://images.pexels.com/photos/298864/pexels-photo-298864.jpeg" alt="Front of men&#039;s Artwork Tee in peach with white and brown dots forming an isometric cube." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Shoes
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">LightBrown</p>
+          </div>
+          <p class="text-sm font-medium black-black-900 bold pr-3">$35</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- product overview3 -->
+ <div class="mt-2">
+  <div class="mx-auto max-w-2xl px-4 py-16 sm:px-6 sm:py-24 lg:max-w-7xl lg:px-8 ">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 pl-5">Women Footwear</h2>
+
+    <div class="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8 ">
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://images.unsplash.com/photo-1610398752800-146f269dfcc8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aGVlbHN8ZW58MHx8MHx8fDA%3D" alt="Front of men&#039;s Basic Tee in black." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90 " />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-white-700 font-bold pl-3 ">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Shoes
+              </a>
+            </h3>
+            <p class="mt-1 text-sm font-bold pl-3"> Skin Color</p>
+          </div>
+          <p class="text-sm font-medium font-bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900">
+        <img src="https://cdn.pixabay.com/photo/2021/10/11/18/56/shoes-6701631_1280.jpg" alt="Front of men&#039;s Basic Tee in white." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+               Women Heels
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Sliver Color</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 font-bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://media.istockphoto.com/id/1003993012/photo/high-heels.jpg?s=612x612&w=0&k=20&c=h05VIlQ-BWiItG2V-UKbxZNQL7UzIArTGMilK6Ejq1Y=" alt="Front of men&#039;s Basic Tee in dark gray." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+               Women Heels
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Rose Gold</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 font-bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://media.istockphoto.com/id/1399347869/photo/she-cant-decide-on-her-footwear.jpg?s=612x612&w=0&k=20&c=e0ZHeQNbfUEpIu4MOkRr8pNwGlE-bg100QfWVNyw1Eo=" alt="Front of men&#039;s Artwork Tee in peach with white and brown dots forming an isometric cube." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Heels
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Multicolors</p>
+          </div>
+          <p class="text-sm font-medium black-black-900 font-bold pr-3">$35</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- jewellary -->
+ <div class="mt-2">
+  <div class="mx-auto max-w-2xl px-4 py-16 sm:px-6 sm:py-24 lg:max-w-7xl lg:px-8 ">
+    <h2 class="text-2xl font-bold tracking-tight text-gray-900 pl-5">Women Jewellery</h2>
+
+    <div class="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8 ">
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://images.pexels.com/photos/32039109/pexels-photo-32039109.jpeg?auto=compress&cs=tinysrgb&h=226.525&fit=crop&w=253.17499999999998&dpr=2" alt="Front of men&#039;s Basic Tee in black." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90 " />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-white-700 font-bold pl-3 ">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Bracelets
+              </a>
+            </h3>
+            <p class="mt-1 text-sm font-bold pl-3"> Whitestones</p>
+          </div>
+          <p class="text-sm font-medium bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900">
+        <img src="https://t3.ftcdn.net/jpg/06/00/94/30/240_F_600943040_ZNSw3baDu0x4WqLAIT5eHIVZP9UMzBib.jpg" alt="Front of men&#039;s Basic Tee in white." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+              Rings
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Rose Gold</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://t4.ftcdn.net/jpg/04/75/03/35/240_F_475033505_pIfJKsWT86jGQIYfAaomZc99MlABYGg1.jpg" alt="Front of men&#039;s Basic Tee in dark gray." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+               Fullset
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">Rose Gold</p>
+          </div>
+          <p class="text-sm font-medium text-black-900 bold pr-3">$35</p>
+        </div>
+      </div>
+      <div class="group relative shadow-2xl bg-white-900 pl-3">
+        <img src="https://media.istockphoto.com/id/2149946809/photo/closeup-of-kundan-necklace-wore-by-indian-bride.jpg?s=612x612&w=0&k=20&c=82Mtlcd1mSqjBMrPrlPJa-uZNGq1NcKlRPAmVUvc3hg=" alt="Front of men&#039;s Artwork Tee in peach with white and brown dots forming an isometric cube." class="aspect-square w-full rounded-md bg-gray-200 object-cover group-hover:opacity-75 lg:aspect-auto lg:h-90" />
+        <div class="mt-4 flex justify-between">
+          <div>
+            <h3 class="text-sm text-black-700 font-bold pl-3">
+              <a href="#">
+                <span aria-hidden="true" class="absolute inset-0"></span>
+                Neckset
+              </a>
+            </h3>
+            <p class="mt-1 text-sm text-black-500 font-bold pl-3">White Stones</p>
+          </div>
+          <p class="text-sm font-medium black-black-900 bold pr-3">$35</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- shoopingcarts -->
+ <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+<button command="show-modal" commandfor="drawer" class="rounded-md bg-gray-950/5 px-2.5 py-1.5 text-sm font-semibold text-gray-900 hover:bg-gray-950/10">Open drawer</button>
+<el-dialog>
+  <dialog id="drawer" aria-labelledby="drawer-title" class="fixed inset-0 size-auto max-h-none max-w-none overflow-hidden bg-transparent not-open:hidden backdrop:bg-transparent">
+    <el-dialog-backdrop class="absolute inset-0 bg-gray-500/75 transition-opacity duration-500 ease-in-out data-closed:opacity-0"></el-dialog-backdrop>
+
+    <div tabindex="0" class="absolute inset-0 pl-10 focus:outline-none sm:pl-16">
+      <el-dialog-panel class="ml-auto block size-full max-w-md transform transition duration-500 ease-in-out data-closed:translate-x-full sm:duration-700">
+        <div class="flex h-full flex-col overflow-y-auto bg-white shadow-xl">
+          <div class="flex-1 overflow-y-auto px-4 py-6 sm:px-6">
+            <div class="flex items-start justify-between">
+              <h2 id="drawer-title" class="text-lg font-medium text-gray-900">Shopping cart</h2>
+              <div class="ml-3 flex h-7 items-center">
+                <button type="button" command="close" commandfor="drawer" class="relative -m-2 p-2 text-gray-400 hover:text-gray-500">
+                  <span class="absolute -inset-0.5"></span>
+                  <span class="sr-only">Close panel</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+                    <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-8">
+              <div class="flow-root">
+                <ul role="list" class="-my-6 divide-y divide-gray-200">
+                  <li class="flex py-6">
+                    <div class="size-24 shrink-0 overflow-hidden rounded-md border border-gray-200">
+                      <img src="https://cdn.pixabay.com/photo/2021/10/11/18/56/shoes-6701631_1280.jpg" alt="Salmon orange fabric pouch with match zipper, gray zipper pull, and adjustable hip belt." class="size-full object-cover" />
+                    </div>
+
+                    <div class="ml-4 flex flex-1 flex-col">
+                      <div>
+                        <div class="flex justify-between text-base font-medium text-gray-900">
+                          <h3>
+                            <a href="#">Throwback Hip Bag</a>
+                          </h3>
+                          <p class="ml-4">$90.00</p>
+                        </div>
+                        <p class="mt-1 text-sm text-gray-500">Salmon</p>
+                      </div>
+                      <div class="flex flex-1 items-end justify-between text-sm">
+                        <p class="text-gray-500">Qty 1</p>
+
+                        <div class="flex">
+                          <button type="button" class="font-medium text-indigo-600 hover:text-indigo-500">Remove</button>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="flex py-6">
+                    <div class="size-24 shrink-0 overflow-hidden rounded-md border border-gray-200">
+                      <img src="https://t4.ftcdn.net/jpg/15/92/98/13/240_F_1592981313_7JoTDUVMOy89abP86QbuAjTDHyAMvnSb.jpg" alt="Front of satchel with blue canvas body, black straps and handle, drawstring top, and front zipper pouch." class="size-full object-cover" />
+                    </div>
+
+                    <div class="ml-4 flex flex-1 flex-col">
+                      <div>
+                        <div class="flex justify-between text-base font-medium text-gray-900">
+                          <h3>
+                            <a href="#">Medium Stuff Satchel</a>
+                          </h3>
+                          <p class="ml-4">$32.00</p>
+                        </div>
+                        <p class="mt-1 text-sm text-gray-500">Blue</p>
+                      </div>
+                      <div class="flex flex-1 items-end justify-between text-sm">
+                        <p class="text-gray-500">Qty 1</p>
+
+                        <div class="flex">
+                          <button type="button" class="font-medium text-indigo-600 hover:text-indigo-500">Remove</button>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                  <li class="flex py-6">
+                    <div class="size-24 shrink-0 overflow-hidden rounded-md border border-gray-200">
+                      <img src="https://t4.ftcdn.net/jpg/04/75/03/35/240_F_475033505_pIfJKsWT86jGQIYfAaomZc99MlABYGg1.jpg" alt="Front of zip tote bag with white canvas, black canvas straps and handle, and black zipper pulls." class="size-full object-cover" />
+                    </div>
+
+                    <div class="ml-4 flex flex-1 flex-col">
+                      <div>
+                        <div class="flex justify-between text-base font-medium text-gray-900">
+                          <h3>
+                            <a href="#">Zip Tote Basket</a>
+                          </h3>
+                          <p class="ml-4">$140.00</p>
+                        </div>
+                        <p class="mt-1 text-sm text-gray-500">White and black</p>
+                      </div>
+                      <div class="flex flex-1 items-end justify-between text-sm">
+                        <p class="text-gray-500">Qty 1</p>
+
+                        <div class="flex">
+                          <button type="button" class="font-medium text-indigo-600 hover:text-indigo-500">Remove</button>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="border-t border-gray-200 px-4 py-6 sm:px-6">
+            <div class="flex justify-between text-base font-medium text-gray-900">
+              <p>Subtotal</p>
+              <p>$262.00</p>
+            </div>
+            <p class="mt-0.5 text-sm text-gray-500">Shipping and taxes calculated at checkout.</p>
+            <div class="mt-6">
+              <a href="#" class="flex items-center justify-center rounded-md border border-transparent bg-indigo-600 px-6 py-3 text-base font-medium text-white shadow-xs hover:bg-indigo-700">Checkout</a>
+            </div>
+            <div class="mt-6 flex justify-center text-center text-sm text-gray-500">
+              <p>
+                or
+                <button type="button" command="close" commandfor="drawer" class="font-medium text-indigo-600 hover:text-indigo-500">
+                  Continue Shopping
+                  <span aria-hidden="true"> &rarr;</span>
+                </button>
+              </p>
+            </div>
+          </div>
+        </div>
+      </el-dialog-panel>
+    </div>
+  </dialog>
+</el-dialog>
+<!-- Drawers -->
+ 
+
+
+
+ 
+
+  </body>
+</html>
